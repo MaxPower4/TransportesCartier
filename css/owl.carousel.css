@@ -109,6 +109,13 @@
   100% {
     opacity: 0; } }
 
+/* @media (max-width: 991px) {
+  .item-slider{
+    background-color: black;
+    background-size: cover;
+  }
+} */
+
 /*
  * 	Owl Carousel - Auto Height Plugin
  */

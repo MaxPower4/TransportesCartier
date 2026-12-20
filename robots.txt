@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /web-antigua/
+Disallow: /scss/
+Allow: /
+
+Sitemap: https://transportescartier.com/sitemap.xml

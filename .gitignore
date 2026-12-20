@@ -113,3 +113,5 @@ Icon
 
 
 # End of https://www.gitignore.io/api/node
+# Fotos originales sin optimizar: la web usa las versiones WebP de img/web/
+img/WhatsApp Image *
